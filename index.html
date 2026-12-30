@@ -51,7 +51,7 @@
     .summary-row { display: flex; justify-content: space-between; margin-top: 10px; font-size: 14px; }
     .summary-total { font-size: 18px; font-weight: 700; color: var(--accent); border-top: 1px solid var(--border); padding-top: 8px; }
     .btn-primary { width: 100%; background: var(--accent); color: #0f172a; border: none; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 14px; margin-top: 10px; cursor: pointer; }
-    .btn-secondary { background: var(--bg-elevated); color: var(--platinum); border: 1px solid var(--border); padding: 10px; border-radius: 8px; font-size: 13px; cursor: pointer; }
+    .btn-secondary { background: var(--bg-elevated); color: var(--platinum); border: 1px solid var(--border); padding: 10px; border-radius: 8px; font-size: 13px; cursor: pointer; width: 100%; }
     .log-entry { font-size: 12px; padding: 8px 0; border-bottom: 1px solid var(--border); line-height: 1.4; }
     .log-time { color: var(--muted); font-family: monospace; font-size: 11px; }
     .badge-high { color: #fca5a5; font-weight: 700; }
@@ -85,7 +85,6 @@
 </div>
 
 <div class="container">
-  <!-- TAB 1: TILL -->
   <div id="view-pos" class="view active">
     <div class="filters">
       <div class="chip active" onclick="filterCat('All', this)">All Items</div>
@@ -112,7 +111,6 @@
     </div>
   </div>
 
-  <!-- TAB 2: STOCK & ADD ITEM -->
   <div id="view-stock" class="view">
     <div class="card-panel">
       <div class="section-title">
@@ -141,7 +139,6 @@
     </div>
   </div>
 
-  <!-- TAB 3: MKSCA AUDIT & PIN SETTINGS -->
   <div id="view-audit" class="view">
     <div class="card-panel">
       <div class="section-title">
@@ -158,4 +155,6 @@
           <div style="font-size:16px;font-weight:700;color:var(--platinum);" id="statCash">KES 0</div>
         </div>
       </div>
-      <div style="margin-top:10px;display:flex;gap:8px;">
+      <div class="row-2" style="margin-top:10px;">
+        <button class="btn-secondary" onclick="requestChangePin()">Change Manager PIN</button>
+
